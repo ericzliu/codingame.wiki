@@ -1,5 +1,5 @@
 如果这道题没有orcs的限制条件，就完全是一个最短路径的问题。
 orcs限制条件说，如果到达一个spot需要的回合数大于等于离这个spot最近的orc到达这个spot所需的回合数，这个spot就不可以使用。
 所以算法是在在最短路算法添加节点的时候，检查此节点是否可以用，如果不可以，就跳过它。
-添加节点的时候，寻找最近的orc可以用KdTree的Nearest neighbor算法。
+寻找最近的orc可以用KdTree的Nearest neighbor算法。
 寻找最短路可以用dijkstra或者bfs。
